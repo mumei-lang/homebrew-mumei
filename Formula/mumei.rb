@@ -9,21 +9,21 @@ class Mumei < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mumei-lang/mumei/releases/download/v0.7.4/mumei-aarch64-apple-darwin.tar.gz"
-      sha256 "cf8c47aee214cce883eb481a26a41be3dab3e2a1a877488ffef672c9134c81f2"
+      url "https://github.com/mumei-lang/mumei/releases/download/v0.7.5/mumei-aarch64-apple-darwin.tar.gz"
+      sha256 "07e0571c1821bd539f8dbcb3c7d4c5da737c018ad3d06800ab896f15079e8a77"
     else
-      url "https://github.com/mumei-lang/mumei/releases/download/v0.7.4/mumei-x86_64-apple-darwin.tar.gz"
-      sha256 "e8596ce9676921ff3f046c36efb1fade242cdfefeb4cd9fc2801a7932ce2b59f"
+      url "https://github.com/mumei-lang/mumei/releases/download/v0.7.5/mumei-x86_64-apple-darwin.tar.gz"
+      sha256 "2543a96cdf05a02ffedd0466b92eef4ba3191dbcea3b07843d71b38c46f2b2b6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mumei-lang/mumei/releases/download/v0.7.4/mumei-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1176423c7d1e07062099da951e2408c90b952b0a0c5521a424d8c5bcb094ed33"
+      url "https://github.com/mumei-lang/mumei/releases/download/v0.7.5/mumei-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d7fb43863b4c4b31648a774930a7325c4983d6d02a636cd812f8a5addd332984"
     else
-      url "https://github.com/mumei-lang/mumei/releases/download/v0.7.4/mumei-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9d6b5c63b5c7bcab1659f393f3aeaddfdb717d72d0ac3b372b8d103fb53dacae"
+      url "https://github.com/mumei-lang/mumei/releases/download/v0.7.5/mumei-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "56564252dcf045611737c9782f34e4a7e01e7d38cd9046170f1c19d5af5af7a4"
     end
   end
 
