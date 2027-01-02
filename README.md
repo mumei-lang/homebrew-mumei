@@ -9,7 +9,7 @@ brew tap mumei-lang/mumei
 brew install mumei
 ```
 
-The formula currently packages Mumei `0.7.7` for supported macOS and Linux architectures. It installs:
+The formula currently packages Mumei `0.7.8` for supported macOS and Linux architectures. It installs:
 
 - the `mumei` executable;
 - the verified standard-library sources under `share/mumei/std`;
